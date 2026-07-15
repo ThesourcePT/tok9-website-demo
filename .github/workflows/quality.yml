@@ -25,7 +25,6 @@ jobs:
           NEXT_PUBLIC_MARKETPLACE_URL: https://example.com/marketplace
           NEXT_PUBLIC_MARKETPLACE_ENABLED: "false"
           NEXT_PUBLIC_STATS_ENABLED: "false"
-          NEXT_PUBLIC_GA_MEASUREMENT_ID: G-TEST123
       - run: npm run test:ui
         env:
           CI: "true"
