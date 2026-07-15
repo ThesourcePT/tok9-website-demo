@@ -1,0 +1,1450 @@
+{
+  "header": {
+    "overview": "Visión General",
+    "architecture": "Arquitectura",
+    "integration": "Integración",
+    "regulatory": "Conformidad",
+    "participation": "Participación",
+    "documentation": "Documentación",
+    "marketLayer": "Mercado"
+  },
+  "footer": {
+    "platform": "Plataforma",
+    "about": "Sobre TOK9",
+    "explorer": "Explorador",
+    "ecosystem": "Ecosistema",
+    "legal": "Jurídico",
+    "terms": "Términos y Condiciones",
+    "privacy": "Política de Privacidad",
+    "risk": "Divulgación de Riesgo",
+    "securityModel": "Modelo de Seguridad",
+    "contact": "Contacto",
+    "copyright": "© 2026 RSD TEC Infrastructure Development Group. Todos los derechos reservados."
+  },
+  "home": {
+    "hero": {
+      "title": "Infraestructura digital para mercados de activos regulados",
+      "description": "Un marco de coordinación DLT permissionado que permite emisión de activos conforme, liquidación determinista y gobernanza del ciclo de vida basada en reglas en sistemas financieros regulados."
+    },
+    "operations": {
+      "title": "Infraestructura operativa para activos regulados",
+      "p1": "Los mercados de activos regulados operan mediante interacción coordinada entre gestores de activos, instituciones bancarias, custodios y autoridades supervisoras.",
+      "p2": "Los flujos operativos suelen depender de procesos de conciliación asíncronos, sistemas de registro heterogéneos y entornos documentales fragmentados entre instituciones.",
+      "p3": "La infraestructura no sustituye a las entidades reguladas. Refuerza la coordinación estructurada entre ellas."
+    },
+    "model": {
+      "title": "Modelo operativo institucional",
+      "p1": "TOK9 estructura la coordinación digital del mercado entre entidades reguladas preservando responsabilidades bancarias, de custodia y de gobernanza.",
+      "p2": "Este modelo permite mayor responsabilidad operativa, trazabilidad estructurada del estado y ejecución determinista de procesos."
+    },
+    "capabilities": {
+      "title": "Capacidades clave",
+      "items": {
+        "deterministic": {
+          "title": "Coordinación determinista",
+          "text": "Los eventos de ciclo de vida y liquidación se ejecutan bajo lógica predefinida con resultados operativos consistentes."
+        },
+        "audit": {
+          "title": "Trazabilidad lista para auditoría",
+          "text": "Los registros de estado estructurados y el enlace documental respaldan revisiones de gobernanza e informes regulatorios."
+        },
+        "interoperability": {
+          "title": "Interoperabilidad institucional",
+          "text": "La infraestructura se alinea con los roles de participantes regulados en lugar de reemplazar instituciones financieras."
+        },
+        "regulatory": {
+          "title": "Alineación regulatoria",
+          "text": "Arquitectura de protocolo diseñada para operar en entornos financieros regulados preservando responsabilidades institucionales."
+        }
+      }
+    }
+  },
+  "ui": {
+    "common": {
+      "home": "Inicio",
+      "view": "Ver",
+      "by": "por",
+      "tx": "Trans.",
+      "quantity": "Cantidad",
+      "approving": "Aprobando...",
+      "buying": "Comprando...",
+      "mockDisabled": "Modo mock: acciones on-chain desactivadas.",
+      "cards": "Tarjetas",
+      "list": "Lista"
+    },
+    "breadcrumb": {
+      "learn": "Aprender",
+      "myAssets": "Mis Activos",
+      "sell": "Vender"
+    },
+    "nav": {
+      "menu": "Menú"
+    },
+    "cookies": {
+      "title": "Consentimiento de Cookies",
+      "body": "TOK9 utiliza cookies esenciales para garantizar la seguridad de la plataforma, las preferencias de idioma y la funcionalidad principal del sitio web. Las cookies opcionales solo se activarán si las acepta expresamente. Para más información, consulte la",
+      "policy": "Política de Privacidad",
+      "reject": "Rechazar cookies opcionales",
+      "accept": "Aceptar cookies"
+    }
+  },
+  "pages": {
+    "contact": {
+      "title": "Contacto",
+      "channels": "Canales de Contacto",
+      "general": "Consultas generales",
+      "institutional": "Consultas institucionales",
+      "security": "Divulgaciones de seguridad",
+      "response": "Tiempos de respuesta: las solicitudes de soporte suelen ser reconocidas en 1-2 días laborables. Las consultas institucionales y de seguridad se priorizan según la gravedad y la urgencia regulatoria."
+    },
+    "gettingStarted": {
+      "back": "Volver al inicio",
+      "title": "Primeros Pasos con TOK9",
+      "intro": "Siga estos pasos para conectar una wallet, revisar disclosures e interactuar con el marketplace TOK9.",
+      "steps": [
+        {
+          "title": "1) Guía paso a paso",
+          "body": "Comience con la configuración de la wallet, revise la guía de compliance y explore listings que se ajusten a sus requisitos."
+        },
+        {
+          "title": "2) Configuración de wallet",
+          "body": "Instale una wallet compatible y proteja su seed phrase. TOK9 no custodia activos ni claves."
+        },
+        {
+          "title": "3) Visión general de compliance",
+          "body": "Revise disclosures, requisitos de elegibilidad y limitaciones jurisdiccionales antes de participar."
+        },
+        {
+          "title": "4) Explorar listings",
+          "body": "Utilice los filtros del marketplace para revisar listings premium y standard con disclosures estructurados.",
+          "primary": "Explorar Marketplace",
+          "secondary": "Conectar Wallet"
+        },
+        {
+          "title": "5) Ejecutar transacciones",
+          "body": "Confirme el detalle de fees y disclosures antes de firmar. Todas las transacciones on-chain son definitivas."
+        },
+        {
+          "title": "6) Gestionar posiciones",
+          "body": "Use My Assets para revisar posiciones, exposición y actividad del portafolio.",
+          "primary": "Ver Portafolio"
+        }
+      ]
+    },
+    "transparency": {
+      "title": "Principios de Transparencia y Divulgación",
+      "intro": "TOK9 prioriza la transparencia on-chain, la divulgación de fees y la visibilidad de governance para apoyar la participación institucional y la integridad del mercado.",
+      "items": [
+        {
+          "title": "Transparencia On-Chain",
+          "body": "Los listings, transacciones y eventos de governance se registran on-chain y pueden auditarse mediante el explorer de TOK9."
+        },
+        {
+          "title": "Divulgación de Fees",
+          "body": "Todas las fees del protocolo y del marketplace se muestran antes de la confirmación de la transacción para garantizar resultados de liquidación previsibles."
+        },
+        {
+          "title": "Publicación de Cambios de Governance",
+          "body": "Las actualizaciones de governance y los cambios de política se documentan para aportar claridad sobre los controles operativos y las decisiones con impacto en el mercado."
+        },
+        {
+          "title": "Transparencia en el Uso de Datos",
+          "body": "TOK9 recopila datos técnicos mínimos y no almacena claves privadas. Consulte la Privacy Policy para más detalles."
+        }
+      ],
+      "stats": "Abrir Transparencia y Estadísticas",
+      "explorer": "Abrir Explorer TOK9"
+    },
+    "learnHow": {
+      "title": "Cómo Funciona TOK9",
+      "intro": "TOK9 combina una blockchain soberana, modelos de activos estructurados y controles alineados con governance para ofrecer un marketplace predecible para activos digitales regulados.",
+      "sections": [
+        {
+          "title": "Ejecución Blockchain",
+          "body": "TOK9 opera en su propia red blockchain, permitiendo costes de ejecución determinísticos, upgrades gestionados por governance y requisitos definidos de participación de validadores."
+        },
+        {
+          "title": "Liquidación y Utilidad del Token",
+          "body": "El token nativo TOK9 se utiliza para la liquidación en el marketplace, fees del protocolo y transacciones on-chain. La lógica de fees está integrada en los smart contracts para garantizar resultados previsibles."
+        },
+        {
+          "title": "Emisión y Ciclo de Vida del Activo",
+          "body": "Los activos se emiten con valoraciones declaradas, reglas de ciclo de vida y metadata on-chain. Las transferencias pueden estar sujetas a controles de governance o condiciones de compliance cuando corresponda."
+        },
+        {
+          "title": "Interacción con el Marketplace",
+          "body": "Los listings ofrecen disclosures estructurados, incluyendo precio, fees y obligaciones del activo. Las transacciones se ejecutan on-chain, con finalidad y trazas de auditoría transparentes."
+        },
+        {
+          "title": "Mecanismos de Governance y Compliance",
+          "body": "Las políticas de governance permiten participación controlada de validadores, procedimientos definidos de upgrade y mecanismos de intervención sobre activos que apoyan la preparación de compliance bajo los marcos europeos de activos digitales."
+        }
+      ],
+      "cta": "Explorar Marketplace"
+    },
+    "overview": {
+      "title": "Infraestructura operativa para activos regulados",
+      "p1": "TOK9 es un framework de infraestructura digital diseñado para mejorar la coordinación operativa en los mercados de activos regulados.",
+      "p2": "Construido sobre una arquitectura permissioned de Distributed Ledger Technology (DLT), TOK9 proporciona coordinación digital estructurada entre participantes financieros regulados, permitiendo una mayor eficiencia operativa, trazabilidad y coordinación determinista de transacciones, al tiempo que preserva la accountability institucional y la supervisión regulatoria.",
+      "p3": "La infraestructura está diseñada para operar dentro de los marcos regulatorios financieros existentes.",
+      "p4": "No sustituye a las entidades reguladas.",
+      "p5": "Refuerza la coordinación estructurada entre ellas.",
+      "p6": "TOK9 es desarrollada por RSD TEC como una capa fundacional de infraestructura digital con potencial de participación multiinstitucional."
+    },
+    "about": {
+      "hero": {
+        "title": "Sobre TOK9",
+        "body1": "TOK9 es una infraestructura de activos digitales alineada con principios de governance, diseñada para respaldar la emisión, gestión e intercambio de activos tokenizados estructurados.",
+        "body2": "Operada por RSD TEC LDA (Portugal), la infraestructura está concebida para entornos institucionales en los que la transparencia, la responsabilidad y el control operativo son esenciales."
+      },
+      "topics": [
+        {
+          "id": "platform-overview",
+          "label": "Visión General de la Plataforma",
+          "title": "Visión General de la Plataforma",
+          "paragraphs": [
+            "TOK9 es una infraestructura de activos digitales alineada con principios de governance, diseñada para respaldar la emisión, gestión e intercambio de activos tokenizados estructurados.",
+            "La plataforma proporciona una capa de coordinación determinista que permite a las instituciones gestionar procesos del ciclo de vida de los activos con transparencia, reglas de governance predecibles y lógica de ejecución verificable.",
+            "En lugar de funcionar como un marketplace puramente descentralizado, TOK9 se centra en habilitar entornos estructurados de activos digitales donde la claridad operativa y la responsabilidad institucional son esenciales."
+          ]
+        },
+        {
+          "id": "operator",
+          "label": "Entidad Operadora",
+          "title": "Entidad Operadora",
+          "paragraphs": [
+            "TOK9 es desarrollada y operada por RSD TEC LDA, una empresa tecnológica con sede en Portugal centrada en infraestructura digital, sistemas distribuidos y plataformas basadas en blockchain.",
+            "RSD TEC es responsable de la dirección estratégica, del stewardship de la infraestructura, del modelo de governance y del desarrollo a largo plazo de la plataforma TOK9.",
+            "La empresa mantiene el marco operativo que respalda la resiliencia de la red, la alineación de governance y la evolución de la plataforma."
+          ]
+        },
+        {
+          "id": "mission",
+          "label": "Misión",
+          "title": "Misión",
+          "paragraphs": [
+            "La misión de TOK9 es ofrecer una infraestructura predecible, transparente y alineada con la governance para los mercados de activos tokenizados.",
+            "Al combinar infraestructura digital determinista con principios de governance institucional, TOK9 busca reducir la ambigüedad operativa y apoyar la evolución de los ecosistemas regulados de activos digitales."
+          ]
+        },
+        {
+          "id": "vision-values",
+          "label": "Visión y Principios",
+          "title": "Visión y Principios",
+          "paragraphs": [
+            "TOK9 se construye sobre principios institucionales diseñados para respaldar la confianza a largo plazo y la resiliencia operativa:"
+          ],
+          "bullets": [
+            "Transparencia en la emisión y la actividad de mercado",
+            "Estructuras económicas y de fees predecibles",
+            "Responsabilidad de governance y auditability",
+            "Seguridad y resiliencia operativa",
+            "Adaptabilidad regulatoria a medida que evolucionan los mercados de activos digitales"
+          ]
+        },
+        {
+          "id": "governance-model",
+          "label": "Modelo de Governance",
+          "title": "Modelo de Governance",
+          "paragraphs": [
+            "TOK9 opera mediante mecanismos estructurados de governance diseñados para garantizar responsabilidad operativa y una evolución predecible del protocolo.",
+            "Este marco incluye procedimientos de upgrade definidos, participación controlada de validadores y alineación de políticas que respaldan la gestión del ciclo de vida de los activos, la supervisión del mercado y la resiliencia operativa a largo plazo."
+          ]
+        },
+        {
+          "id": "regulatory-posture",
+          "label": "Posición Regulatoria",
+          "title": "Posición Regulatoria",
+          "paragraphs": [
+            "TOK9 está diseñada para operar en entornos definidos por la regulación de activos digitales y por requisitos institucionales de compliance.",
+            "La arquitectura de la plataforma respalda transparencia de governance, auditability y responsabilidad operativa, sin implicar ninguna licencia o autorización regulatoria específica más allá de las formalmente obtenidas por las entidades participantes."
+          ]
+        }
+      ]
+    },
+    "integration": {
+      "hero": {
+        "title": "Segregación Institucional de Funciones",
+        "body1": "TOK9 establece una separación estructurada entre los participantes institucionales implicados en el ciclo de vida de los activos tokenizados.",
+        "body2": "Cada participante actúa dentro de un ámbito operativo claramente definido, garantizando responsabilidad, transparencia y alineación regulatoria en todo el ecosistema. Este modelo permite a las entidades financieras tradicionales y a los proveedores de infraestructura digital coordinar la gestión del ciclo de vida de los activos preservando sus respectivas responsabilidades."
+      },
+      "topics": [
+        {
+          "id": "investor",
+          "label": "Capa del Inversor",
+          "title": "Capa del Inversor",
+          "intro": "La capa del inversor representa a los participantes que asignan capital a activos tokenizados dentro del ecosistema TOK9.",
+          "detail": "Los inversores acceden a instrumentos tokenizados a través de canales de distribución regulados y se benefician de registros transparentes de titularidad y de un historial transaccional trazable respaldado por la infraestructura blockchain subyacente.",
+          "bullets": [
+            "Participación en oportunidades de inversión tokenizadas",
+            "Titularidad de representaciones digitales de activos",
+            "Monitorización de cartera e interacción transaccional",
+            "Participación en mercado secundario cuando esté disponible"
+          ],
+          "closing": "Esta capa representa el lado de participación de capital dentro del ecosistema y conecta a los inversores finales con productos tokenizados gestionados institucionalmente."
+        },
+        {
+          "id": "manager",
+          "label": "Gestor de Activos Regulado",
+          "title": "Gestor de Activos Regulado",
+          "intro": "El gestor de activos regulado es responsable de estructurar productos de inversión tokenizados y de garantizar que los activos subyacentes cumplan requisitos operativos, financieros y de governance.",
+          "detail": "Este rol conecta los procesos tradicionales de gestión de activos con la infraestructura digital del protocolo TOK9, permitiendo supervisión del ciclo de vida de los activos dentro de un marco institucional controlado.",
+          "bullets": [
+            "Estructuración de activos y preparación para tokenización",
+            "Administración de inversores y gestión del registro",
+            "Governance y supervisión del ciclo de vida de los activos",
+            "Reporting regulatorio y operativo"
+          ],
+          "closing": "Este rol garantiza que los productos tokenizados permanezcan alineados con estándares definidos de governance y reporting a lo largo de su ciclo de vida."
+        },
+        {
+          "id": "bank",
+          "label": "Institución Bancaria Regulada",
+          "title": "Institución Bancaria Regulada",
+          "intro": "Las instituciones bancarias proporcionan la capa financiera de settlement y custodia que respalda las operaciones con activos tokenizados.",
+          "detail": "Estas entidades garantizan que los flujos de capital, la custodia de fondos y los procedimientos de compliance sigan marcos regulatorios financieros establecidos al interactuar con el ecosistema TOK9.",
+          "bullets": [
+            "Custodia de fondos de inversores e instrumentos financieros",
+            "Procesamiento de pagos fiat y coordinación del settlement",
+            "Procedimientos AML, KYC y de compliance regulatoria",
+            "Conciliación y reporting financiero"
+          ],
+          "closing": "Esta capa conecta las operaciones financieras reguladas con el modelo de coordinación digital del protocolo TOK9."
+        },
+        {
+          "id": "tok9",
+          "label": "Infraestructura TOK9",
+          "title": "Infraestructura TOK9",
+          "intro": "La infraestructura TOK9 proporciona la capa de coordinación digital que permite emitir, gestionar y transferir activos tokenizados entre participantes.",
+          "detail": "Mediante smart contracts deterministas y gestión distribuida del estado, el protocolo asegura que los eventos del ciclo de vida de los activos queden registrados con transparencia, preservando al mismo tiempo las estructuras institucionales de governance.",
+          "bullets": [
+            "Ejecución determinista de smart contracts",
+            "Coordinación del ciclo de vida de activos tokenizados",
+            "Registro distribuido de estado",
+            "Sincronización de procesos interinstitucionales"
+          ],
+          "closing": "La infraestructura reduce la ambigüedad operativa al tiempo que mantiene las estructuras de governance y compliance requeridas en entornos financieros regulados."
+        }
+      ]
+    },
+    "participation": {
+      "hero": {
+        "title": "Participación",
+        "body1": "Marco de participación para inversores, instituciones y socios del ecosistema que interactúan con la infraestructura TOK9."
+      },
+      "topics": [
+        {
+          "id": "investor",
+          "label": "Participación del Inversor",
+          "title": "Participación del Inversor",
+          "paragraphs": [
+            "Los inversores acceden a activos tokenizados emitidos dentro del ecosistema TOK9 a través de canales de distribución regulados y marketplaces conformes.",
+            "La participación puede implicar la adquisición de representaciones digitales de activos del mundo real, como proyectos de infraestructura, instrumentos financieros o vehículos de inversión estructurados.",
+            "La participación del inversor puede incluir:"
+          ],
+          "bullets": [
+            "Acceso a oportunidades de inversión tokenizadas",
+            "Titularidad de representaciones digitales de activos",
+            "Registros transparentes de titularidad on-chain",
+            "Monitorización de cartera y transparencia del ciclo de vida",
+            "Participación en mercado secundario cuando esté disponible"
+          ]
+        },
+        {
+          "id": "institutional",
+          "label": "Participación Institucional",
+          "title": "Participación Institucional",
+          "paragraphs": [
+            "TOK9 respalda a actores institucionales que buscan participar en ecosistemas de activos tokenizados mediante onboarding estructurado y alineación de governance.",
+            "Los participantes institucionales pueden incluir:"
+          ],
+          "bullets": [
+            "Gestores de activos",
+            "Instituciones financieras",
+            "Proveedores de liquidez",
+            "Socios tecnológicos estratégicos",
+            "Plataformas institucionales de inversión"
+          ]
+        },
+        {
+          "id": "issuers",
+          "label": "Emisores de Activos",
+          "title": "Emisores de Activos",
+          "paragraphs": [
+            "Las organizaciones pueden utilizar la infraestructura TOK9 para estructurar y emitir instrumentos financieros tokenizados o representaciones digitales de activos del mundo real.",
+            "Los emisores pueden utilizar TOK9 para:"
+          ],
+          "bullets": [
+            "Tokenización de activos del mundo real",
+            "Productos de inversión estructurados",
+            "Infraestructura de valores digitales",
+            "Governance y reporting del ciclo de vida de los activos",
+            "Canales de distribución institucional"
+          ]
+        },
+        {
+          "id": "liquidity",
+          "label": "Socios de Liquidez",
+          "title": "Socios de Liquidez",
+          "paragraphs": [
+            "Los participantes de liquidez ayudan a facilitar entornos de mercado activos dentro del ecosistema TOK9.",
+            "Los participantes de liquidez pueden incluir:"
+          ],
+          "bullets": [
+            "Creadores de mercado",
+            "Plataformas de trading",
+            "Proveedores de liquidez",
+            "Inversores institucionales"
+          ]
+        }
+      ]
+    },
+    "regulatory": {
+      "hero": {
+        "title": "Alineación Operativa con el Marco Regulatorio",
+        "body1": "TOK9 está diseñado como capa base operativa para entornos financieros regulados donde la transparencia, la responsabilidad y el control operativo son esenciales. La arquitectura del protocolo prioriza la auditabilidad, la ejecución determinista y la governance institucional.",
+        "body2": "En lugar de replicar modelos de blockchain pública totalmente anónimos, TOK9 se centra en una infraestructura que respalda workflows de compliance, supervisión estructurada y responsabilidad operativa claramente definida entre las entidades participantes."
+      },
+      "topics": [
+        {
+          "id": "institutional-accountability",
+          "label": "Responsabilidad Institucional",
+          "title": "Preservación de la Responsabilidad Institucional",
+          "paragraphs": [
+            "El protocolo TOK9 garantiza que la emisión de activos, la gestión operativa y las acciones de governance permanezcan atribuibles a entidades responsables. Esta estructura permite propiedad clara, trazabilidad de las operaciones y responsabilidad bien definida en todo el ecosistema.",
+            "Al preservar la responsabilidad institucional a lo largo del ciclo de vida de los activos tokenizados, el protocolo respalda entornos donde la governance, la supervisión y la responsabilidad operativa deben permanecer claramente asignadas."
+          ]
+        },
+        {
+          "id": "role-based-governance",
+          "label": "Governance Basada en Roles",
+          "title": "Governance de Acceso Basada en Roles",
+          "paragraphs": [
+            "Las capacidades operativas dentro del ecosistema TOK9 siguen principios estructurados de control de acceso. Los distintos actores interactúan con el protocolo a través de roles definidos, garantizando que las operaciones críticas sigan reglas de governance predecibles.",
+            "Este enfoque basado en roles ayuda a mantener la separación de responsabilidades al tiempo que respalda interacciones seguras y revisables entre instituciones participantes."
+          ]
+        },
+        {
+          "id": "permissioned-participation",
+          "label": "Participación Permissionada",
+          "title": "Participación Permissionada en la Red",
+          "paragraphs": [
+            "La red TOK9 está diseñada en torno a una participación controlada dentro de sus capas principales de infraestructura. Este enfoque respalda estabilidad operativa, governance coordinada y alineación con entornos donde la compliance regulatoria y la fiabilidad de la red son esenciales.",
+            "En lugar de depender de una participación pública irrestricta, TOK9 prioriza un modelo operativo controlado más adecuado para contextos institucionales y regulados."
+          ]
+        },
+        {
+          "id": "audit-trail",
+          "label": "Rastro de Auditoría",
+          "title": "Rastro de Auditoría Estructurado",
+          "paragraphs": [
+            "Todas las interacciones con el protocolo generan registros on-chain verificables, permitiendo el seguimiento transparente de eventos del ciclo de vida de los activos y de acciones operativas.",
+            "Esta auditability garantiza que las actividades dentro del ecosistema puedan ser revisadas, validadas y monitorizadas cuando sea necesario."
+          ]
+        },
+        {
+          "id": "deterministic-execution",
+          "label": "Ejecución Determinista",
+          "title": "Lógica de Ejecución Determinista y Revisable",
+          "paragraphs": [
+            "Los smart contracts y las reglas del protocolo están diseñados para ejecutarse de forma determinista y predecible. Esto asegura que las operaciones del ciclo de vida de los activos, las interacciones del marketplace y las transferencias de valor sigan una lógica claramente definida que pueda revisarse y verificarse de forma independiente.",
+            "Al combinar ejecución determinista con verificación transparente del estado, TOK9 permite que las operaciones con activos tokenizados se realicen de manera predecible y revisable, adecuada para entornos regulados."
+          ]
+        }
+      ]
+    },
+    "docs": {
+      "hero": {
+        "title": "Documentación",
+        "body1": "Documentación técnica y orientación operativa para la red TOK9, la market layer y una infraestructura preparada para compliance."
+      },
+      "topics": [
+        {
+          "label": "Arquitectura del Protocolo",
+          "description": "Componentes de red, ejecución determinista y estructura de governance.",
+          "sections": [
+            {
+              "title": "Arquitectura del Protocolo",
+              "paragraphs": [
+                "TOK9 está diseñada como una infraestructura en capas para la tokenización de activos del mundo real. La arquitectura separa la base blockchain, los contratos del protocolo, los servicios operativos y las aplicaciones de usuario final, permitiendo a múltiples operadores desarrollar soluciones sobre un conjunto común y auditable de reglas."
+              ]
+            },
+            {
+              "title": "Capa de Red Besu",
+              "paragraphs": [
+                "La capa base de red se construye sobre Hyperledger Besu, proporcionando compatibilidad EVM, operación permissionada y gestión de nodos de nivel enterprise. Esto permite la integración con tooling estándar de Ethereum manteniendo una participación controlada de validadores y una governance operativa estructurada.",
+                "Besu ofrece observabilidad robusta, patrones de despliegue predecibles y controles de infraestructura privada adecuados para entornos regulados. En TOK9, esta capa sustenta los contratos del protocolo y la orquestación de servicios, con una separación clara entre responsabilidades de infraestructura y lógica de aplicación."
+              ]
+            },
+            {
+              "title": "Consenso QBFT",
+              "paragraphs": [
+                "TOK9 utiliza consenso QBFT (Istanbul Byzantine Fault Tolerant) para proporcionar producción determinista de bloques y finalidad inmediata una vez que un bloque es confirmado. Este modelo es adecuado para redes institucionales y permissionadas en las que se requiere settlement predecible y responsabilidad de los validadores.",
+                "QBFT también mejora la fiabilidad operativa al reducir la incertidumbre de los forks y permitir conjuntos de validadores controlados mediante políticas de governance. En la práctica, esto posibilita un comportamiento auditable y de baja variación en la ejecución de operaciones del protocolo y flujos de settlement del marketplace."
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Ciclo de Vida de Smart Contracts",
+          "description": "Emisión, controles de ciclo de vida y flujos de ejecución del marketplace.",
+          "sections": [
+            {
+              "title": "Ciclo de Vida de Smart Contracts",
+              "paragraphs": [
+                "El ciclo de vida de un activo en TOK9 comienza con una valoración off-chain y su conversión a TOK bajo una lógica operativa de 1 TOK = 1 EUR. Después, el activo se representa on-chain mediante un NFT fraccionado, donde el tokenId corresponde al 100 % de un activo físico único. El contrato Tok9NFT gestiona la emisión, la metadata, el supply fraccionado, la valoración declarada y las posibles operaciones de desactivación exigidas por condiciones legales o de compliance.",
+                "Tras la emisión, las fracciones pueden mantenerse, transferirse entre wallets o negociarse en el marketplace del ecosistema. En el contexto de mercado, royalties y platform fees se distribuyen de forma atómica, mientras que el valor declarado puede ser actualizado por un operador autorizado cuando existan señales confirmadas de apreciación. Este modelo garantiza trazabilidad completa desde la tokenización inicial hasta la negociación secundaria."
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Governance de Validadores",
+          "description": "Marco de governance, procesos de actualización y alineación de políticas.",
+          "sections": [
+            {
+              "title": "Governance de Validadores",
+              "paragraphs": [
+                "La red TOK9 opera sobre infraestructura permissionada con governance controlada, adecuada a contextos regulados y requisitos de compliance. El modelo está diseñado para asegurar finalidad inmediata de bloque, previsibilidad operativa y control sobre los participantes de la red validadora.",
+                "La governance de validadores está centralizada en la fase actual para garantizar estabilidad, seguridad y capacidad de respuesta. Esto permite gestionar con mayor rigor admisiones, revocaciones, políticas operativas y continuidad del servicio, preservando al mismo tiempo compatibilidad EVM y auditabilidad completa del protocolo."
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Modelo de Fees",
+          "description": "Categorías deterministas de fees, transparencia y ejemplos.",
+          "sections": [
+            {
+              "title": "Modelo de Fees",
+              "paragraphs": [
+                "El diseño económico de TOK9 se basa en fees simples y predecibles vinculadas a la actividad real del ecosistema, evitando tokenomics inflacionarias o mecanismos especulativos. Los ingresos del protocolo proceden de operaciones como creación de activos, transferencias peer-to-peer, premium listings, ventas en marketplace y flujos de redención para salida del ecosistema.",
+                "En las ventas en marketplace, el sistema aplica royalties y platform fee, mientras que en operaciones directas pueden existir transfer fees reducidas. La lógica está diseñada para que las aplicaciones construidas sobre el protocolo operen con transparencia de costes y una distribución financiera claramente definida."
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Integración de Compliance",
+          "description": "Postura alineada con MiCA, preparación AML/KYC e integridad de mercado.",
+          "sections": [
+            {
+              "title": "Integración de Compliance",
+              "paragraphs": [
+                "La arquitectura de TOK9 está diseñada para integrarse con workflows de compliance, incluidos procesos KYC/AML, controles operativos y automatización de actualizaciones del valor declarado. La capa de servicios del protocolo soporta componentes auxiliares como indexación de eventos, gateways de metadata, APIs y workflows automatizados que refuerzan la supervisión y la reconciliación operativa.",
+                "Este enfoque permite que operadores institucionales y aplicaciones reguladas trabajen sobre una infraestructura común, preservando la trazabilidad, la separación entre capa de protocolo y capa de aplicación, y la capacidad de responder a requerimientos regulatorios sin depender de infraestructura pública abierta."
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Visión General de RPC y Explorer",
+          "description": "Acceso por gateway, enlaces al explorer y publicación de disclosure.",
+          "sections": [
+            {
+              "title": "Visión General de RPC y Explorer",
+              "paragraphs": [
+                "El protocolo se apoya en una red compatible con EVM, lo que permite la integración con wallets, frontends, pipelines de automatización y herramientas de observabilidad de eventos. La capa de acceso RPC soporta interacciones de lectura y escritura con los contratos del ecosistema, mientras que la observabilidad de la red puede complementarse con explorers privados o interfaces dedicadas a entornos institucionales.",
+                "Para su publicación pública en el sitio web, esta capa debe describirse de forma funcional sin exponer endpoints internos, topología privada de nodos ni detalles sensibles de infraestructura. El foco debe estar en la compatibilidad técnica, la auditabilidad y la capacidad de integración, no en identificadores operativos de entornos de producción."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "architecture": {
+      "hero": {
+        "title": "Arquitectura Técnica",
+        "body1": "Marco de Distributed Ledger Technology (DLT) permissionado con lógica de ejecución determinista y governance institucional de nodos."
+      },
+      "topics": [
+        {
+          "id": "core",
+          "label": "Visión General de la Arquitectura"
+        },
+        {
+          "id": "nodes",
+          "label": "Participación Institucional de Nodos"
+        },
+        {
+          "id": "asset",
+          "label": "Capa de Representación de Activos"
+        },
+        {
+          "id": "governance",
+          "label": "Capa de Lógica de Governance"
+        },
+        {
+          "id": "settlement",
+          "label": "Capa de Settlement Determinista"
+        },
+        {
+          "id": "docs",
+          "label": "Capa de Documentación y Anclaje de Estado"
+        },
+        {
+          "id": "resilience",
+          "label": "Resiliencia de la Infraestructura"
+        }
+      ],
+      "sections": {
+        "core": {
+          "paragraphs": [
+            "TOK9 opera sobre una infraestructura permissionada de Distributed Ledger Technology (DLT), donde los nodos participantes funcionan bajo parámetros definidos de governance y autorización institucional."
+          ],
+          "bullets": [
+            "Secuenciación determinista de transacciones",
+            "Control de acceso basado en roles",
+            "Lógica estructurada de ciclo de vida",
+            "Trazabilidad del estado de nivel institucional",
+            "Participación controlada de nodos",
+            "Modelos de deployment de alta disponibilidad"
+          ]
+        },
+        "nodes": {
+          "paragraphs": [
+            "Los participantes institucionales autorizados pueden operar validating nodes dentro del entorno permissionado DLT."
+          ],
+          "bullets": [
+            "Políticas de control de acceso definidas",
+            "Procedimientos de onboarding institucional",
+            "Reglas de participación en governance"
+          ]
+        },
+        "asset": {
+          "paragraphs": [
+            "Registro digital estructurado correspondiente a activos del mundo real definidos jurídicamente."
+          ]
+        },
+        "governance": {
+          "paragraphs": [
+            "La gestión del ciclo de vida basada en reglas e integrada soporta:"
+          ],
+          "bullets": [
+            "Eventos de suscripción",
+            "Eventos de redención",
+            "Lógica de transferencia de propiedad",
+            "Actualizaciones administrativas"
+          ]
+        },
+        "settlement": {
+          "paragraphs": [
+            "Las transacciones son validadas y registradas por nodos autorizados que operan dentro del entorno permissionado DLT."
+          ],
+          "bullets": [
+            "Resultados de ejecución predefinidos",
+            "Propagación coherente del estado entre nodos",
+            "Menor dependencia de conciliación",
+            "Trazabilidad de transacciones inmutable y alineada con auditoría"
+          ]
+        },
+        "docs": {
+          "paragraphs": [
+            "Vinculación estructurada entre los registros de estado del libro mayor distribuido y la documentación legal, contractual y financiera pertinente."
+          ],
+          "bullets": [
+            "Asociación documental con marca temporal",
+            "Trazabilidad de eventos de governance",
+            "Soporte estructurado de auditoría"
+          ]
+        },
+        "resilience": {
+          "paragraphs": [
+            "La arquitectura soporta modelos de deployment de alta disponibilidad, incluyendo:"
+          ],
+          "bullets": [
+            "Distribución redundante de nodos",
+            "Mecanismos de failover",
+            "Replicación distribuida del estado",
+            "Consideraciones de uptime a nivel institucional"
+          ]
+        }
+      }
+    },
+    "faq": {
+      "hero": {
+        "title": "Preguntas Frecuentes",
+        "body1": "Referencia institucional sobre operaciones de red, governance, comisiones, preparación para compliance y consideraciones de riesgo."
+      },
+      "topics": [
+        {
+          "id": "platform",
+          "label": "Visión General de la Plataforma"
+        },
+        {
+          "id": "compliance",
+          "label": "Compliance y Governance"
+        },
+        {
+          "id": "fees",
+          "label": "Fees y Economía"
+        },
+        {
+          "id": "operations",
+          "label": "Operaciones del Marketplace"
+        },
+        {
+          "id": "risk",
+          "label": "Riesgo y Custodia"
+        },
+        {
+          "id": "access",
+          "label": "Acceso y Navegación"
+        }
+      ],
+      "items": {
+        "platform": [
+          {
+            "q": "¿Qué es TOK9?",
+            "a": "TOK9 es una plataforma de infraestructura digital alineada con la governance para activos tokenizados estructurados, operada por RSD TEC LDA."
+          },
+          {
+            "q": "¿TOK9 está construida sobre Ethereum?",
+            "a": "No. TOK9 funciona sobre su propia infraestructura blockchain."
+          },
+          {
+            "q": "¿Quién opera TOK9?",
+            "a": "TOK9 es operada por RSD TEC LDA (Portugal), responsable de la governance, la seguridad y la estrategia de la plataforma."
+          },
+          {
+            "q": "¿TOK9 es descentralizada?",
+            "a": "TOK9 utiliza una governance controlada de validadores para respaldar estabilidad operativa y alineación con compliance."
+          }
+        ],
+        "compliance": [
+          {
+            "q": "¿Los activos están regulados o licenciados?",
+            "a": "TOK9 está diseñada para operar de forma compliance-ready. La plataforma no afirma disponer de una licencia regulatoria específica más allá de las que poseen las entidades participantes."
+          },
+          {
+            "q": "¿TOK9 realiza comprobaciones KYC o AML?",
+            "a": "TOK9 soporta workflows de compliance AML/KYC. Los requisitos de onboarding son definidos por el emisor y la jurisdicción aplicable."
+          },
+          {
+            "q": "¿Qué jurisdicciones están soportadas?",
+            "a": "TOK9 alinea sus operaciones con los requisitos jurisdiccionales. El acceso se restringe cuando las obligaciones regulatorias así lo exigen."
+          },
+          {
+            "q": "¿Puede la governance intervenir en los activos?",
+            "a": "Sí. La governance puede suspender o desactivar activos bajo políticas definidas de carácter legal, de seguridad o de compliance."
+          },
+          {
+            "q": "¿Se pueden desactivar activos?",
+            "a": "Sí. Los activos pueden ser desactivados bajo autoridad de governance en determinados escenarios legales o de compliance."
+          }
+        ],
+        "fees": [
+          {
+            "q": "¿Las fees son volátiles?",
+            "a": "No. Las fees son deterministas y se aplican a nivel de protocolo."
+          },
+          {
+            "q": "¿Para qué se utiliza el token TOK9?",
+            "a": "El token nativo de TOK9 se utiliza para settlement de transacciones, fees del protocolo y operaciones del marketplace."
+          },
+          {
+            "q": "¿Qué fees debo esperar?",
+            "a": "Modelo actual: TokToken transfer fee del 0,02 %, TokToken burn fee del 0,02 %, marketplace buy fee del 0,10 % total (0,05 % royalty + 0,05 % platform), y premium listing fee de 50 TOK."
+          },
+          {
+            "q": "¿En qué se diferencian los listings premium y standard?",
+            "a": "Los premium listings reciben visibilidad mejorada y aplican una listing fee fija de 50 TOK. Los standard listings no aplican listing fee."
+          },
+          {
+            "q": "¿Dónde puedo aprender más sobre fees y disclosures?",
+            "a": "Consulte la página Fees y la página Risk Disclosure para definiciones detalladas."
+          }
+        ],
+        "operations": [
+          {
+            "q": "¿Pueden fraccionarse los NFTs?",
+            "a": "Sí. Los NFTs se fraccionan cuando el activo se emite con fractional supply."
+          },
+          {
+            "q": "¿Cómo evalúo un listing?",
+            "a": "Revise los disclosures del listing relativos a derechos del activo, estado del ciclo de vida, estructura de fees y condiciones de transferencia."
+          },
+          {
+            "q": "¿Las transacciones son definitivas?",
+            "a": "Sí. Las transacciones on-chain son finales e irreversibles una vez confirmadas."
+          },
+          {
+            "q": "¿Cómo se tratan los datos?",
+            "a": "TOK9 recopila un mínimo de datos técnicos y no almacena claves privadas. Consulte la Privacy Policy para más detalles."
+          }
+        ],
+        "risk": [
+          {
+            "q": "¿Qué riesgos debo considerar?",
+            "a": "Los principales riesgos incluyen volatilidad de mercado, restricciones de liquidez, fallos tecnológicos, cambios regulatorios y riesgo de custody de wallet."
+          },
+          {
+            "q": "¿Qué ocurre si pierdo acceso a mi wallet?",
+            "a": "La seguridad de la wallet es responsabilidad suya. TOK9 no puede recuperar claves privadas perdidas ni revertir transacciones."
+          }
+        ],
+        "access": [
+          {
+            "q": "¿Cómo conecto una wallet?",
+            "a": "Utilice el flujo Connect Wallet para vincular una wallet compatible y autorizar transacciones on-chain."
+          },
+          {
+            "q": "¿Dónde puedo ver la actividad de la red?",
+            "a": "Utilice la página Activity y los enlaces al TOK9 explorer para revisar eventos on-chain y audit trails."
+          }
+        ]
+      }
+    },
+    "privacy": {
+      "hero": {
+        "title": "Política de Privacidad",
+        "updated": "Última actualización: 01/03/2026",
+        "body1": "Esta Política de Privacidad explica cómo pueden tratarse los datos personales al interactuar con la infraestructura y los servicios de TOK9."
+      },
+      "topics": [
+        {
+          "id": "controller-identity",
+          "label": "Identidad del Responsable",
+          "title": "Identidad del Responsable",
+          "paragraphs": [
+            "TOK9 es operada por RSD TEC LDA (Portugal), que actúa como responsable del tratamiento de los datos personales procesados a través de la plataforma."
+          ]
+        },
+        {
+          "id": "data-categories-purpose",
+          "label": "Categorías de Datos y Finalidad",
+          "title": "Categorías de Datos y Finalidad",
+          "paragraphs": [
+            "TOK9 puede procesar categorías limitadas de datos necesarias para operar la infraestructura y apoyar a los usuarios."
+          ],
+          "bullets": [
+            "Direcciones de wallet y metadata de transacción: utilizadas para la interacción con blockchain, la validación de transacciones y la auditability de las operaciones del protocolo.",
+            "Logs técnicos: utilizados para la monitorización de la seguridad de la plataforma, el diagnóstico operativo y la estabilidad del sistema.",
+            "Comunicaciones de support: información proporcionada voluntariamente por los usuarios al contactar con el support de TOK9 o al presentar consultas de servicio."
+          ]
+        },
+        {
+          "id": "legal-bases",
+          "label": "Bases Jurídicas",
+          "title": "Bases Jurídicas",
+          "paragraphs": [
+            "Las actividades de tratamiento se basan en las siguientes bases jurídicas cuando resulta aplicable:"
+          ],
+          "bullets": [
+            "Intereses legítimos: mantenimiento de la seguridad, fiabilidad e integridad de la infraestructura de la plataforma.",
+            "Necesidad contractual: prestación de acceso a los servicios TOK9 y respuesta a solicitudes de los usuarios.",
+            "Obligaciones legales: cuando el tratamiento de datos es necesario para cumplir requisitos legales o regulatorios aplicables."
+          ]
+        },
+        {
+          "id": "retention",
+          "label": "Conservación",
+          "title": "Conservación",
+          "paragraphs": [
+            "Los datos personales solo se conservan durante el tiempo necesario para cumplir exigencias operativas, legales o regulatorias."
+          ]
+        },
+        {
+          "id": "your-rights",
+          "label": "Sus Derechos",
+          "title": "Sus Derechos",
+          "paragraphs": [
+            "Dependiendo de la normativa aplicable en materia de protección de datos, los usuarios pueden tener derecho a:"
+          ],
+          "bullets": [
+            "Solicitar acceso a sus datos personales",
+            "Solicitar la rectificación de información inexacta",
+            "Solicitar la supresión de datos personales cuando sea legalmente aplicable",
+            "Restringir u oponerse a determinadas actividades de tratamiento",
+            "Solicitar la portabilidad de los datos cuando sea técnicamente viable",
+            "Presentar una reclamación ante una autoridad de control competente"
+          ]
+        },
+        {
+          "id": "security-measures",
+          "label": "Medidas de Seguridad",
+          "title": "Medidas de Seguridad",
+          "paragraphs": [
+            "TOK9 aplica medidas técnicas y organizativas diseñadas para proteger la integridad de los datos y la seguridad de la plataforma."
+          ],
+          "bullets": [
+            "Mecanismos de control de acceso",
+            "Monitorización de la infraestructura",
+            "Prácticas de hosting y operación seguras",
+            "TOK9 no almacena claves privadas ni controla las wallets de los usuarios."
+          ]
+        },
+        {
+          "id": "contact",
+          "label": "Contacto",
+          "title": "Contacto",
+          "paragraphs": [
+            "Para consultas sobre privacy o solicitudes relacionadas con derechos de protección de datos, contacte con:"
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "hero": {
+        "title": "Términos y Condiciones",
+        "updated": "Última actualización: 01/03/2026",
+        "body1": "Le rogamos que lea atentamente estos términos y condiciones, ya que se aplican a todos los usuarios de la infraestructura TOK9.",
+        "body2": "Al acceder a la plataforma, conectar una wallet o interactuar con ella, usted declara que ha leído, comprendido y aceptado íntegramente estos términos, creando un acuerdo jurídicamente vinculante entre usted y RSD TEC LDA."
+      },
+      "topics": [
+        {
+          "id": "corporate-information",
+          "label": "1. Información Corporativa",
+          "title": "1. Información Corporativa",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "La Plataforma TOK9 (\"Plataforma\") es propiedad y está operada por:"
+            },
+            {
+              "type": "paragraph",
+              "text": "RSD TEC LDA"
+            },
+            {
+              "type": "paragraph",
+              "text": "Sociedad constituida conforme a las leyes de la República Portuguesa."
+            },
+            {
+              "type": "paragraph",
+              "text": "Email: support@toknine.com"
+            },
+            {
+              "type": "paragraph",
+              "text": "RSD TEC LDA es responsable de la operación técnica, el desarrollo y el mantenimiento de la infraestructura blockchain y del marketplace TOK9."
+            }
+          ]
+        },
+        {
+          "id": "general-provisions",
+          "label": "2. Disposiciones Generales",
+          "title": "2. Disposiciones Generales",
+          "blocks": [
+            {
+              "type": "list",
+              "intro": "Estos Términos regulan el acceso y el uso de la Plataforma TOK9, incluyendo:",
+              "items": [
+                "Conexión de wallet",
+                "Interacción con activos digitales",
+                "Participación en el marketplace",
+                "Publicación de listings",
+                "Transacciones on-chain"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "TOK9 opera como una plataforma de infraestructura tecnológica."
+            },
+            {
+              "type": "list",
+              "intro": "RSD TEC LDA:",
+              "items": [
+                "No actúa como intermediario financiero",
+                "No presta asesoramiento de inversión",
+                "No actúa como fiduciario",
+                "No realiza custody de fondos ni tokens de usuarios"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Todas las transacciones ocurren directamente entre participantes de la blockchain."
+            }
+          ]
+        },
+        {
+          "id": "definitions",
+          "label": "3. Definiciones",
+          "title": "3. Definiciones",
+          "blocks": [
+            {
+              "type": "list",
+              "items": [
+                "Plataforma: el sitio TOK9, la red blockchain y los servicios asociados.",
+                "Usuario: cualquier persona física o jurídica que acceda o utilice la Plataforma.",
+                "Activo Digital: cualquier activo tokenizado emitido o negociado en TOK9.",
+                "Token: el token nativo de la blockchain TOK9 utilizado para settlement y lógica de fees.",
+                "Listing: activo digital ofrecido para interacción primaria o secundaria en marketplace.",
+                "Wallet: wallet digital de terceros compatible con TOK9.",
+                "KYC: proceso de verificación de identidad requerido por la legislación aplicable."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eligibility",
+          "label": "4. Elegibilidad",
+          "title": "4. Elegibilidad",
+          "blocks": [
+            {
+              "type": "list",
+              "intro": "Para utilizar TOK9, los Usuarios deben:",
+              "items": [
+                "Tener al menos 18 años",
+                "Disponer de plena capacidad legal",
+                "No estar sujetos a sanciones de la UE o internacionales",
+                "No residir en jurisdicciones prohibidas"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "RSD TEC LDA se reserva el derecho de restringir el acceso en función de requisitos regulatorios."
+            }
+          ]
+        },
+        {
+          "id": "account-and-wallet",
+          "label": "5. Cuenta y Wallet",
+          "title": "5. Cuenta y Wallet",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "TOK9 no requiere cuentas de custody."
+            },
+            {
+              "type": "paragraph",
+              "text": "Los usuarios interactúan a través de wallets externas."
+            },
+            {
+              "type": "list",
+              "intro": "Los usuarios son los únicos responsables de:",
+              "items": [
+                "Proteger sus claves privadas",
+                "Revisar las transacciones antes de firmar",
+                "Garantizar la compatibilidad de la wallet"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "La pérdida de claves privadas implica la pérdida irreversible de acceso."
+            }
+          ]
+        },
+        {
+          "id": "platform-services",
+          "label": "6. Servicios de la Plataforma",
+          "title": "6. Servicios de la Plataforma",
+          "blocks": [
+            {
+              "type": "list",
+              "intro": "TOK9 permite:",
+              "items": [
+                "Emisión de activos digitales",
+                "Listing y negociación en marketplace",
+                "Settlement on-chain",
+                "Aplicación determinista de protocol fees"
+              ]
+            },
+            {
+              "type": "list",
+              "intro": "TOK9 no garantiza:",
+              "items": [
+                "Rendimiento de activos",
+                "Liquidez",
+                "Retornos",
+                "Finalización de proyectos de terceros"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "user-obligations",
+          "label": "7. Obligaciones del Usuario",
+          "title": "7. Obligaciones del Usuario",
+          "blocks": [
+            {
+              "type": "list",
+              "intro": "Los usuarios aceptan:",
+              "items": [
+                "Proporcionar información precisa cuando se requiera",
+                "Cumplir la legislación aplicable",
+                "Evitar conductas fraudulentas o manipuladoras",
+                "No intentar explotar vulnerabilidades de smart contracts"
+              ]
+            },
+            {
+              "type": "list",
+              "intro": "Las actividades prohibidas incluyen:",
+              "items": [
+                "Manipulación de mercado",
+                "Evasión de sanciones",
+                "Infracciones AML",
+                "Interferencia técnica no autorizada"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fees",
+          "label": "8. Comisiones",
+          "title": "8. Comisiones",
+          "blocks": [
+            {
+              "type": "list",
+              "intro": "La Plataforma puede aplicar:",
+              "items": [
+                "Fees a nivel de protocolo",
+                "Fees de transacción en marketplace",
+                "Fees de listing"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Las fees se divulgan antes de la confirmación de la transacción."
+            },
+            {
+              "type": "paragraph",
+              "text": "Todas las transacciones blockchain son finales e irreversibles."
+            }
+          ]
+        },
+        {
+          "id": "compliance-and-aml",
+          "label": "9. Compliance y AML",
+          "title": "9. Compliance y AML",
+          "blocks": [
+            {
+              "type": "list",
+              "intro": "Cuando sea legalmente exigible, TOK9 podrá:",
+              "items": [
+                "Exigir verificación de identidad",
+                "Realizar sanctions screening",
+                "Restringir transacciones",
+                "Reportar actividades sospechosas a autoridades competentes"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "RSD TEC LDA se reserva el derecho de suspender o restringir interacciones en escenarios relacionados con compliance."
+            }
+          ]
+        },
+        {
+          "id": "suspension-and-termination",
+          "label": "10. Suspensión y Terminación",
+          "title": "10. Suspensión y Terminación",
+          "blocks": [
+            {
+              "type": "list",
+              "intro": "RSD TEC LDA podrá suspender o terminar el acceso si:",
+              "items": [
+                "Se incumplen los Términos",
+                "Se sospecha actividad ilegal",
+                "Lo exige una autoridad competente"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "Los usuarios pueden cesar el uso en cualquier momento."
+            }
+          ]
+        },
+        {
+          "id": "limitation-of-liability",
+          "label": "11. Limitación de Responsabilidad",
+          "title": "11. Limitación de Responsabilidad",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "La Plataforma se proporciona sobre una base \"AS IS\"."
+            },
+            {
+              "type": "list",
+              "intro": "RSD TEC LDA no será responsable de:",
+              "items": [
+                "Pérdidas de mercado",
+                "Fallos de la red blockchain",
+                "Compromiso de la wallet",
+                "Conducta indebida de terceros",
+                "Cambios regulatorios"
+              ]
+            },
+            {
+              "type": "paragraph",
+              "text": "La responsabilidad máxima se limita a las fees pagadas en los 12 meses anteriores."
+            }
+          ]
+        },
+        {
+          "id": "intellectual-property",
+          "label": "12. Propiedad Intelectual",
+          "title": "12. Propiedad Intelectual",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Toda la propiedad intelectual relacionada con TOK9 pertenece a RSD TEC LDA. Los usuarios no pueden reproducir, copiar ni explotar comercialmente materiales de la plataforma sin autorización escrita."
+            }
+          ]
+        },
+        {
+          "id": "data-protection",
+          "label": "13. Protección de Datos",
+          "title": "13. Protección de Datos",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Los datos personales se tratan de conformidad con el RGPD y con la legislación portuguesa de protección de datos. Consulte la Privacy Policy para más detalles."
+            }
+          ]
+        },
+        {
+          "id": "force-majeure",
+          "label": "14. Fuerza Mayor",
+          "title": "14. Fuerza Mayor",
+          "blocks": [
+            {
+              "type": "list",
+              "intro": "RSD TEC LDA no será responsable por eventos fuera de su control razonable, incluyendo:",
+              "items": [
+                "Desastres naturales",
+                "Incidentes cibernéticos",
+                "Órdenes regulatorias",
+                "Interrupciones de infraestructura"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dispute-resolution",
+          "label": "15. Resolución de Disputas",
+          "title": "15. Resolución de Disputas",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "Estos Términos se rigen por la ley portuguesa."
+            },
+            {
+              "type": "paragraph",
+              "text": "Jurisdicción: tribunales de Lisboa, Portugal."
+            }
+          ]
+        },
+        {
+          "id": "amendments",
+          "label": "16. Modificaciones",
+          "title": "16. Modificaciones",
+          "blocks": [
+            {
+              "type": "paragraph",
+              "text": "RSD TEC LDA podrá actualizar estos Términos previa notificación."
+            },
+            {
+              "type": "paragraph",
+              "text": "El uso continuado constituye aceptación."
+            }
+          ]
+        }
+      ]
+    },
+    "risk": {
+      "hero": {
+        "title": "Divulgación de Riesgos",
+        "body1": "Visión general de los principales riesgos asociados a los ecosistemas de activos digitales y a la participación en la infraestructura TOK9."
+      },
+      "topics": [
+        {
+          "id": "general-risk-statement",
+          "label": "Declaración General de Riesgo"
+        },
+        {
+          "id": "market-risk",
+          "label": "Riesgo de Mercado"
+        },
+        {
+          "id": "liquidity-risk",
+          "label": "Riesgo de Liquidez"
+        },
+        {
+          "id": "technology-risk",
+          "label": "Riesgo Tecnológico"
+        },
+        {
+          "id": "regulatory-risk",
+          "label": "Riesgo Regulatorio"
+        },
+        {
+          "id": "governance-risk",
+          "label": "Riesgo de Governance"
+        },
+        {
+          "id": "infrastructure-limitation",
+          "label": "Limitación de Infraestructura"
+        },
+        {
+          "id": "no-guarantee",
+          "label": "Sin Garantía"
+        }
+      ],
+      "sections": {
+        "general-risk-statement": {
+          "title": "Declaración General de Riesgo",
+          "cards": [
+            {
+              "title": "Declaración General de Riesgo",
+              "paragraphs": [
+                "La participación en ecosistemas de activos digitales implica riesgos financieros, tecnológicos y regulatorios. Cualquier interacción con activos tokenizados debe basarse en una evaluación independiente y, cuando proceda, en asesoramiento profesional."
+              ]
+            }
+          ]
+        },
+        "market-risk": {
+          "title": "Riesgo de Mercado",
+          "cards": [
+            {
+              "title": "Riesgo de Mercado",
+              "paragraphs": [
+                "Los activos tokenizados pueden estar sujetos a volatilidad de precios y fluctuaciones de mercado. El rendimiento pasado de cualquier activo o instrumento financiero no garantiza resultados futuros."
+              ]
+            }
+          ]
+        },
+        "liquidity-risk": {
+          "title": "Riesgo de Liquidez",
+          "cards": [
+            {
+              "title": "Riesgo de Liquidez",
+              "paragraphs": [
+                "Determinados activos digitales pueden tener una actividad de negociación limitada. Los participantes no siempre podrán comprar o vender activos al precio o en el momento deseado."
+              ]
+            }
+          ]
+        },
+        "technology-risk": {
+          "title": "Riesgo Tecnológico",
+          "cards": [
+            {
+              "title": "Riesgo Tecnológico",
+              "paragraphs": [
+                "Los sistemas basados en blockchain pueden verse afectados por vulnerabilidades de software, interrupciones de red o incidentes de ciberseguridad que impacten en la disponibilidad o funcionalidad del sistema."
+              ]
+            }
+          ]
+        },
+        "regulatory-risk": {
+          "title": "Riesgo Regulatorio",
+          "cards": [
+            {
+              "title": "Riesgo Regulatorio",
+              "paragraphs": [
+                "Los marcos regulatorios que rigen los activos digitales evolucionan globalmente. Futuros desarrollos regulatorios pueden afectar la estructura de mercado, la disponibilidad de activos o los requisitos de participación."
+              ]
+            }
+          ]
+        },
+        "governance-risk": {
+          "title": "Riesgo de Governance",
+          "cards": [
+            {
+              "title": "Riesgo de Governance",
+              "paragraphs": [
+                "Bajo determinadas circunstancias de governance o legales, las transferencias de activos, la negociación o las operaciones de la plataforma pueden ser restringidas, pausadas o modificadas para cumplir exigencias regulatorias o de seguridad."
+              ]
+            }
+          ]
+        },
+        "infrastructure-limitation": {
+          "title": "Limitación de Infraestructura",
+          "cards": [
+            {
+              "title": "Limitación de Infraestructura",
+              "paragraphs": [
+                "TOK9 opera como infraestructura que da soporte a ecosistemas de activos tokenizados y no presta asesoramiento financiero, recomendaciones de inversión ni servicios de gestión de activos."
+              ]
+            }
+          ]
+        },
+        "no-guarantee": {
+          "title": "Sin Garantía",
+          "cards": [
+            {
+              "title": "Sin Garantía",
+              "paragraphs": [
+                "La infraestructura TOK9 se proporciona sobre una base \"as-is\". No existe garantía alguna en cuanto a rentabilidad, rendimiento del activo, condiciones de liquidez o disponibilidad de mercado a largo plazo."
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "securityModel": {
+      "hero": {
+        "title": "Modelo de Seguridad",
+        "body1": "Visión general de la arquitectura de seguridad de TOK9 en red, contratos, governance de acceso y auditabilidad."
+      },
+      "topics": [
+        {
+          "id": "security-overview",
+          "label": "Visión General de Seguridad"
+        },
+        {
+          "id": "network-security",
+          "label": "Seguridad de la Red"
+        },
+        {
+          "id": "smart-contract-security",
+          "label": "Seguridad de Smart Contracts"
+        },
+        {
+          "id": "access-control-model",
+          "label": "Modelo de Control de Acceso"
+        },
+        {
+          "id": "operational-security",
+          "label": "Seguridad Operativa"
+        },
+        {
+          "id": "auditability",
+          "label": "Auditabilidad"
+        }
+      ],
+      "sections": {
+        "security-overview": {
+          "title": "Modelo de Seguridad",
+          "paragraphs": [
+            "El protocolo TOK9 está diseñado con una arquitectura de seguridad por capas que combina infraestructura blockchain permissionada, controles de smart contracts, gestión de acceso basada en roles y governance operativa."
+          ],
+          "bullets": [
+            "Seguridad de la Red",
+            "Seguridad de Smart Contracts",
+            "Modelo de Control de Acceso",
+            "Seguridad Operativa",
+            "Auditabilidad"
+          ]
+        },
+        "network-security": {
+          "title": "Seguridad de la Red",
+          "paragraphs": [
+            "La red TOK9 opera sobre una infraestructura permissionada de Hyperledger Besu utilizando consenso QBFT, lo que permite participación controlada de validadores, finalidad determinista y ejecución estable de transacciones."
+          ]
+        },
+        "smart-contract-security": {
+          "title": "Seguridad de Smart Contracts",
+          "paragraphs": [
+            "El protocolo utiliza smart contracts dedicados para emisión de tokens, representación de activos e interacciones del marketplace, con protecciones como guards frente a reentrancy, comprobaciones de overflow de Solidity 0.8.x, reglas de validación de fees y ejecución atómica de transacciones."
+          ]
+        },
+        "access-control-model": {
+          "title": "Modelo de Control de Acceso",
+          "paragraphs": [
+            "Las operaciones del protocolo están protegidas mediante Role-Based Access Control. Permisos sensibles como token minting, token burning, creación de activos, actualizaciones de valuation y desactivación judicial se asignan a roles operativos específicos, quedando los permisos críticos protegidos mediante multisignature."
+          ]
+        },
+        "operational-security": {
+          "title": "Seguridad Operativa",
+          "paragraphs": [
+            "La seguridad operativa incluye governance de validadores, separación de roles, prácticas de gestión de claves y procedimientos de infraestructura controlados que respaldan resiliencia y funcionamiento predecible del protocolo."
+          ]
+        },
+        "auditability": {
+          "title": "Auditabilidad",
+          "paragraphs": [
+            "Todas las acciones del protocolo generan eventos on-chain inmutables, permitiendo rastrear y auditar completamente emisión de tokens, eventos del ciclo de vida de activos, actividad del marketplace, acciones administrativas y actualizaciones de valor."
+          ]
+        }
+      }
+    }
+  }
+}
