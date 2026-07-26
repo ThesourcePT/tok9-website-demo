@@ -2,6 +2,8 @@
   "name": "tok9-website-demo",
   "version": "0.1.0",
   "private": true,
+  "license": "UNLICENSED",
+  "description": "Edição pública e sanitizada de demonstração do website institucional TOK9.",
   "type": "module",
   "packageManager": "npm@10.9.8",
   "engines": {

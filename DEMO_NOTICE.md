@@ -14,7 +14,9 @@ but the private repositories, their operational history, production
 configuration, credentials, customer information, proprietary workflows, and
 infrastructure remain confidential and are not included here.
 
-For legitimate technical or commercial evaluation of the functional private
-repositories, request access by email at
-[xavidsilva@gmail.com](mailto:xavidsilva@gmail.com). Access is discretionary
-and may require identity verification and a confidentiality agreement.
+Any legitimate technical or commercial evaluation request must use a private,
+previously verified institutional channel. Access is discretionary and may
+require identity verification, authorization and a confidentiality agreement.
+
+Public visibility does not make this repository open source and does not grant
+permission to copy, use, modify or redistribute TOK9 proprietary materials.
